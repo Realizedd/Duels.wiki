@@ -1,31 +1,44 @@
-# Index
-1. [/duel](https://github.com/RealizedMC/Duels/wiki/Commands/#duel)
-   - [/duel [username]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-username)
-   - [/duel [username] [money]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-username-money)
-   - [/duel accept [username]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-accept-username)
-   - [/duel deny [username]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-deny-username)
-   - [/duel stats](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-stats)
-   - [/duel stats [username]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-stats-username)
-   - [/duel toggle](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-toggle)
-   - [/duel top [wins\|losses\|kit name]](https://github.com/RealizedMC/Duels/wiki/Commands/#duel-top-winslosseskit-name)
-2. [/spectate](https://github.com/RealizedMC/Duels/wiki/Commands/#spectate)
-   - [/spectate [username]](https://github.com/RealizedMC/Duels/wiki/Commands/#spectate-username)
-3. [/duels](https://github.com/RealizedMC/Duels/wiki/Commands/#duels)
-   - [/duels create [name]](https://github.com/RealizedMC/Duels/wiki/Commands/#duels-create-name)
-   - [/duels set [name] [1\|2]](https://github.com/RealizedMC/Duels/wiki/Commands/#duels-set-name-12)
-   - [/duels delete [name]](https://github.com/RealizedMC/Duels/wiki/Commands/#duels-delete-name)
-   - [/duels info [name]](https://github.com/RealizedMC/Duels/wiki/Commands/#duels-info-name)
-   - [/duels toggle [name]](https://github.com/RealizedMC/Duels/wiki/Commands/#duels-toggle-name)
+## <a name="top" href="#wiki-top">•</a>Index
+**Commands**
+1. [/duel](#duel)
+   - [/duel [username]](#duel-username)
+   - [/duel [username] [money]](#duel-username-money)
+   - [/duel accept [username]](#duel-accept-username)
+   - [/duel deny [username]](#duel-deny-username)
+   - [/duel stats](#duel-stats)
+   - [/duel stats [username]](#duel-stats-username)
+   - [/duel toggle](#duel-toggle)
+   - [/duel top [wins\|losses\|kit name]](#duel-top-winslosseskit-name)
+2. [/spectate](#spectate)
+   - [/spectate [username]](#spectate-username)
+
+**Admin Commands**
+
+3. [/duels](#duels)
+   - [/duels create [name]](#duels-create-name)
+   - [/duels set [name] [1\|2]](#duels-set-name-12)
+   - [/duels delete [name]](#duels-delete-name)
+   - [/duels info [name]](#duels-info-name)
+   - [/duels toggle [name]](#duels-toggle-name)
    - /duels savekit [name]
    - /duels loadkit [name]
    - /duels deletekit [name]
    - /duels setitem [name]
    - /duels useoption [name] [usepermission\|arenaspecific]
-
+   - /duels addsign [name] [money]
+   - /duels delsign
+   - /duels setrating [name] [kit] [amount]
+   - /duels edit [name] [wins\|losses] [amount]
+   - /duels resetrating [name] [kit\|all]
+   - /duels reset [name]
+   - /duels setlobby
+   - /duels playsound [name]
+   - /duels reload
+   - /duels reload [module]
 
 For more information on permissions, see [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions/).
 ***
-# /duel
+## <a name="duel" href="#duel">•</a>/duel
 **Description:**
 
 Displays the help page.
@@ -38,9 +51,9 @@ Displays the help page.
 
 `duels.duel (default: true)`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel [username]
+## <a name="/duel [username]" href="#duel-username">•</a>/duel [username]
 **Description:**
 
 Sends a duel request to player.
@@ -53,9 +66,9 @@ Sends a duel request to player.
 
 `duels.duel (default: true)`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel [username] [money]
+## <a name="/duel [username] [money]" href="#duel-username-money">•</a>/duel [username] [money]
 **Description:**
 
 Sends a duel request to player with given bet.
@@ -68,9 +81,9 @@ Sends a duel request to player with given bet.
 
 `duels.duel (default: true)`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel accept [username]
+## <a name="/duel accept [username]" href="#duel-accept-username">•</a>/duel accept [username]
 **Description:**
 
 Accepts the duel request from player.
@@ -83,9 +96,9 @@ Accepts the duel request from player.
 
 `duels.duel (default: true)`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel deny [username]
+## <a name="/duel deny [username]" href="#duel-deny-username">•</a>/duel deny [username]
 **Description:**
 
 Denies the duel request from player.
@@ -98,9 +111,9 @@ Denies the duel request from player.
 
 `duels.duel (default: true)`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel stats
+## <a name="/duel stats" href="#duel-stats">•</a>/duel stats
 **Description:**
 
 Displays your duel stats.
@@ -113,9 +126,9 @@ Displays your duel stats.
 
 `duels.stats`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel stats [username]
+## <a name="/duel stats [username]" href="#duel-stats-username">•</a>/duel stats [username]
 **Description:**
 
 Displays duel stats of the player.
@@ -128,9 +141,9 @@ Displays duel stats of the player.
 
 `duels.stats.others`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel toggle
+## <a name="/duel toggle" href="#duel-toggle">•</a>/duel toggle
 **Description:**
 
 Enables/Disables receiving duel requests. Players with **duels.admin** will bypass this option.
@@ -143,9 +156,9 @@ Enables/Disables receiving duel requests. Players with **duels.admin** will bypa
 
 `duels.toggle`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duel top [wins\|losses\|kit name]
+## <a name="/duel top [wins\|losses\|kit name]" href="#duel-top-winslosseskit-name">•</a>/duel top [wins\|losses\|kit name]
 **Description:**
 
 Displays the top 10 players with the most wins, losses, or elo rating for kit.
@@ -158,9 +171,9 @@ Displays the top 10 players with the most wins, losses, or elo rating for kit.
 
 `duels.top`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /spectate
+## <a name="/spectate" href="#spectate">•</a>/spectate
 **Description:**
 
 Displays the help page.
@@ -173,9 +186,9 @@ Displays the help page.
 
 `duels.spectate`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /spectate [username]
+## <a name="/spectate [username]" href="#spectate-username">•</a>/spectate [username]
 **Description:**
 
 Spectates a player in duel.
@@ -188,9 +201,9 @@ Spectates a player in duel.
 
 `duels.spectate`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels
+## <a name="/duels" href="#duels">•</a>/duels
 **Description:**
 
 Displays the help page.
@@ -203,9 +216,9 @@ Displays the help page.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels create [name]
+## <a name="/duels create [name]" href="#duels-create-name">•</a>/duels create [name]
 **Description:**
 
 Creates an arena with given name.
@@ -218,9 +231,9 @@ Creates an arena with given name.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels set [name] [1\|2]
+## <a name="/duels set [name] [1\|2]" href="#duels-set-name-12">•</a>/duels set [name] [1\|2]
 **Description:**
 
 Sets the teleport position of an arena.
@@ -233,9 +246,9 @@ Sets the teleport position of an arena.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels delete [name]
+## <a name="/duels delete [name]" href="#duels-delete-name">•</a>/duels delete [name]
 **Description:**
 
 Deletes an arena.
@@ -248,9 +261,9 @@ Deletes an arena.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels info [name]
+## <a name="/duels info [name]" href="#duels-info-name">•</a>/duels info [name]
 **Description:**
 
 Displays information about arena with given name.
@@ -263,9 +276,9 @@ Displays information about arena with given name.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
 ***
-# /duels toggle [name]
+## <a name="/duels toggle [name]" href="#duels-toggle-name">•</a>/duels toggle [name]
 **Description:**
 
 Enables/Disables an arena.
@@ -278,4 +291,4 @@ Enables/Disables an arena.
 
 `duels.admin`
 
-[Return to Top](https://github.com/RealizedMC/Duels/wiki/Commands/#index)
+[Return to Top](#index)
