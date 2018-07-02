@@ -1,3 +1,5 @@
+For more information on permissions, see [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions/).
+
 ## <a name="top" href="#wiki-top">•</a>Index
 **[Player Commands](#player-commands)**
 1. [/duel](#duel)
@@ -37,7 +39,6 @@
    - [/duels reload [module]](#duels-reload-module)
    - [/duels reload](#duels-reload)
 
-For more information on permissions, see [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions/).
 ***
 
 # <a name="Player Commands" href="#player-commands">•</a>Player Commands
