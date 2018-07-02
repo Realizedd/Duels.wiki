@@ -20,11 +20,11 @@
    - [/duels delete [name]](#duels-delete-name)
    - [/duels info [name]](#duels-info-name)
    - [/duels toggle [name]](#duels-toggle-name)
-   - /duels savekit [name]
-   - /duels loadkit [name]
-   - /duels deletekit [name]
-   - /duels setitem [name]
-   - /duels useoption [name] [usepermission\|arenaspecific]
+   - [/duels savekit [name]](#duels-savekit-name)
+   - [/duels loadkit [name]](#duels-loadkit-name)
+   - [/duels deletekit [name]](#duels-deletekit-name)
+   - [/duels setitem [name]](#duels-setitem-name)
+   - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
    - /duels addsign [name] [money]
    - /duels delsign
    - /duels setrating [name] [kit] [amount]
@@ -286,6 +286,76 @@ Enables/Disables an arena.
 **Usage:**
 
 `/duels toggle [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels savekit [name]" href="#duels-savekit-name">•</a>/duels savekit [name]
+**Description:**
+
+Saves a kit with given name.
+
+**Usage:**
+
+`/duels savekit [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels loadkit [name]" href="#duels-loadkit-name">•</a>/duels loadkit [name]
+**Description:**
+
+Loads the selected kit to your inventory.
+
+**Usage:**
+
+`/duels loadkit [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels deletekit [name]" href="#duels-deletekit-name">•</a>/duels deletekit [name]
+**Description:**
+
+Deletes a kit with given name.
+
+**Usage:**
+
+`/duels deletekit [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels setitem [name]" href="#duels-setitem-name">•</a>/duels setitem [name]
+**Description:**
+
+Sets the displayed item for selected kit.
+
+**Usage:**
+
+`/duels setitem [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels useoption [name] [usepermission\|arenaspecific]" href="#duels-useoption-name-usepermissionarenaspecific">•</a>/duels useoption [name] [usepermission\|arenaspecific]
+**Description:**
+
+Enable/disable options for kit.
+
+**Usage:**
+
+`/duels useoption [name] [usepermission|arenaspecific]`
 
 **Permission:**
 
