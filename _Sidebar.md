@@ -3,4 +3,4 @@
 * [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions)
 * [Placeholders](https://github.com/RealizedMC/Duels/wiki/Placeholders)
 * [Updating From v2](https://github.com/RealizedMC/Duels/wiki/Updating-From-v2)
-* [Configuration Example](https://github.com/RealizedMC/Duels/blob/master/src/main/resources/config.yml)
+* [Configuration Example](https://github.com/RealizedMC/Duels/blob/master/duels-plugin/src/main/resources/config.yml)
