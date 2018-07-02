@@ -1,10 +1,10 @@
 # Duels Wiki
 Welcome to the wiki of [Duels](https://www.spigotmc.org/resources/duels.20171/).
 
-### Frequently Asked Questions
+### [Frequently Asked Questions](https://github.com/RealizedMC/Duels/wiki/FAQ)
 
 ***
-**Q. Template Question (Change later)**
+**Q. Coming soon**
 
-A. See [Test](https://github.com/RealizedMC/Duels/wiki/Test).
+A. Coming soon
 ***
