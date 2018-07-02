@@ -1,14 +1,20 @@
 # Command permissions
 | Permission | Command |
 | ---------- | ------- |
-| tokenmanager.use | /token |
-| tokenmanager.use.send  | /token send |
-| tokenmanager.use.shop    | /token [shop \| shops]  |
-| tokenmanager.use.top | /token top |
-| tokenmanager.admin | /tm |
+| duels.duel (default: true) | /duel |
+| duels.stats  | /duel stats |
+| duels.stats.others | /duel stats [username]  |
+| duels.toggle | /duel toggle |
+| duels.top | /duel top |
+| duels.spectate | /spectate |
+| duels.admin | /duels |
 
 # Other permissions
 | Permission | Description |
 | ---------- | ----------- |
-| tokenmanager.use.shop.[name] | If a shop has `use-permission` enabled, this permission is required to access the shop. |
-| tokenmanager.use.shop.[name]-[slot] | If a shop item has `use-permission` enabled, this permission is required to purchase the item. |
+| duels.kits.<kit name> | If a kit has usePermission option enabled, this permission is required to use the kit. |
+| duels.kits.* | Allows access to all kits with usePermission option enabled. |
+| duels.spectate.anonymously | Allows spectating without notifying the players in arena. |
+| duels.teleport.bypass | Allows teleporting to players in duel even if `prevent-teleport-to-match-players` is enabled in config. |
+| duels.use.<setting name> | If a request setting has usePermission enabled, this permission is required to access the setting. |
+| duels.use.* | Allows access to all request settings with usePermission option enabled. |
