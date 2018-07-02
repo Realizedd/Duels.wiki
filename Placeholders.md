@@ -4,8 +4,8 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
 
 | Placeholder | Description |
 |-|-|
-| %tm_tokens% | Displays the token balance. |
-| %tm_tokens_formatted% | Displays the formatted token balance. (Example: 1200000 tokens -> 1.2M tokens) |
+| %duels_wins% | Displays the total duel wins of a player. |
+| %duels_losses% | Displays the total duel losses of a player. |
 
 ## Placeholder for [Maximvdw's Plugins](https://www.spigotmc.org/resources/authors/maximvdw.6687/)
 
@@ -15,5 +15,5 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 
 | Placeholder | Description |
 |-|-|
-| {tm_tokens} | Displays the token balance. |
-| {tm_tokens_formatted} | Displays the formatted token balance. (Example: 1200000 tokens -> 1.2M tokens) |
+| {duels_wins} | Displays the total duel wins of a player. |
+| {duels_losses} | Displays the total duel losses of a player. |
