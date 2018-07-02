@@ -1,5 +1,5 @@
 ## <a name="top" href="#wiki-top">•</a>Index
-**Commands**
+**[Player Commands](#player-commands)**
 1. [/duel](#duel)
    - [/duel [username]](#duel-username)
    - [/duel [username] [money]](#duel-username-money)
@@ -12,7 +12,7 @@
 2. [/spectate](#spectate)
    - [/spectate [username]](#spectate-username)
 
-**Admin Commands**
+**[Admin Commands](#admin-commands)**
 
 3. [/duels](#duels)
    - [/duels create [name]](#duels-create-name)
@@ -25,19 +25,22 @@
    - [/duels deletekit [name]](#duels-deletekit-name)
    - [/duels setitem [name]](#duels-setitem-name)
    - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
-   - /duels addsign [name] [money]
-   - /duels delsign
-   - /duels setrating [name] [kit] [amount]
-   - /duels edit [name] [wins\|losses] [amount]
-   - /duels resetrating [name] [kit\|all]
-   - /duels reset [name]
-   - /duels setlobby
-   - /duels playsound [name]
-   - /duels reload
-   - /duels reload [module]
+   - [/duels addsign [kitname] [money]](#duels-addsign-kitname-money)
+   - [/duels delsign](#duels-delsign)
+   - [/duels list](#duels-list)
+   - [/duels setrating [username] [kitname] [amount]](#duels-setrating-username-kitname-amount)
+   - [/duels edit [username] [wins\|losses] [amount]](#duels-edit-username-winslosses-amount)
+   - [/duels resetrating [username] [kitname\|all]](#duels-resetrating-username-kitnameall)
+   - [/duels reset [username]](#duels-reset-username)
+   - [/duels setlobby](#duels-setlobby)
+   - [/duels playsound [name]](#duels-playsound-name)
+   - [/duels reload [module]](#duels-reload-module)
+   - [/duels reload](#duels-reload)
 
 For more information on permissions, see [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions/).
 ***
+
+# <a name="Player Commands" href="#player-commands">•</a>Player Commands
 ## <a name="duel" href="#duel">•</a>/duel
 **Description:**
 
@@ -203,6 +206,7 @@ Spectates a player in duel.
 
 [Return to Top](#index)
 ***
+# <a name="Admin Commands" href="#admin-commands">•</a>Admin Commands
 ## <a name="/duels" href="#duels">•</a>/duels
 **Description:**
 
@@ -356,6 +360,160 @@ Enable/disable options for kit.
 **Usage:**
 
 `/duels useoption [name] [usepermission|arenaspecific]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels addsign [kitname] [money]" href="#duels-addsign-kitname-money">•</a>/duels addsign [kitname] [money]
+**Description:**
+
+Creates a queue sign with selected kit and bet.
+
+**Usage:**
+
+`/duels addsign [kitname] [money]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels delsign" href="#duels-delsign">•</a>/duels delsign
+**Description:**
+
+Deletes the queue sign you are looking at.
+
+**Usage:**
+
+`/duels delsign`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels list" href="#duels-list">•</a>/duels list
+**Description:**
+
+Displays a list of arenas, kits, and queue signs.
+
+**Usage:**
+
+`/duels list`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels setrating [username] [kitname] [amount]" href="#duels-setrating-username-kitname-amount">•</a>/duels setrating [username] [kitname] [amount]
+**Description:**
+
+Sets player's rating for kit.
+
+**Usage:**
+
+`/duels setrating [username] [kitname] [amount]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels edit [username] [wins\|losses] [amount]" href="#duels-edit-username-winslosses-amount">•</a>/duels edit [username] [wins\|losses] [amount]
+**Description:**
+
+Sets player's wins or losses to given amount.
+
+**Usage:**
+
+`/duels edit [username] [wins|losses] [amount]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels resetrating [username] [kitname\|all]" href="#duels-resetrating-username-kitnameall">•</a>/duels resetrating [username] [kitname\|all]
+**Description:**
+
+Resets specified kit's rating or all ratings for player.
+
+**Usage:**
+
+`/duels resetrating [username] [kitname\|all]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels reset [username]" href="#duels-reset-username">•</a>/duels reset [username]
+**Description:**
+
+Resets player's stats.
+
+**Usage:**
+
+`/duels reset [username]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels setlobby" href="#duels-setlobby">•</a>/duels setlobby
+**Description:**
+
+Sets duel lobby on your current location.
+
+**Usage:**
+
+`/duels setlobby`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels playsound [name]" href="#duels-playsound-name">•</a>/duels playsound [name]
+**Description:**
+
+Plays the selected sound if defined in config.
+
+**Usage:**
+
+`/duels playsound [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels reload [module]" href="#duels-reload-module">•</a>/duels reload [module]
+**Description:**
+
+Reloads specified module.
+
+**Usage:**
+
+`/duels reload [module]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels reload" href="#duels-reload">•</a>/duels reload
+**Description:**
+
+Reloads the whole plugin.
+
+**Usage:**
+
+`/duels reload`
 
 **Permission:**
 
