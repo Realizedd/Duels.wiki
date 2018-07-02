@@ -18,3 +18,4 @@
 | duels.teleport.bypass | Allows teleporting to players in duel even if `prevent-teleport-to-match-players` is enabled in config. |
 | duels.use.<setting name> | If a request setting has usePermission enabled, this permission is required to access the setting. |
 | duels.use.* | Allows access to all request settings with usePermission option enabled. |
+| duels.admin | Parent of all the permissions listed above. |
