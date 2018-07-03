@@ -10,7 +10,7 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duel stats](#duel-stats)
    - [/duel stats [username]](#duel-stats-username)
    - [/duel toggle](#duel-toggle)
-   - [/duel top [wins\|losses\|kit name]](#duel-top-winslosseskit-name)
+   - [/duel top [wins\|losses\|kitname]](#duel-top-winslosseskitname)
 2. [/spectate](#spectate)
    - [/spectate [username]](#spectate-username)
 
@@ -162,14 +162,14 @@ Enables/Disables receiving duel requests. Players with **duels.admin** will bypa
 
 [Return to Top](#index)
 ***
-## <a name="/duel top [wins\|losses\|kit name]" href="#duel-top-winslosseskit-name">•</a>/duel top [wins\|losses\|kit name]
+## <a name="/duel top [wins\|losses\|kitname]" href="#duel-top-winslosseskitname">•</a>/duel top [wins\|losses\|kitname]
 **Description:**
 
 Displays the top 10 players with the most wins, losses, or elo rating for kit.
 
 **Usage:**
 
-`/duel top [wins\|losses\|kit name]`
+`/duel top [wins\|losses\|kitname]`
 
 **Permission:**
 
