@@ -169,7 +169,7 @@ Displays the top 10 players with the most wins, losses, or elo rating for kit.
 
 **Usage:**
 
-`/duel top [wins\|losses\|kitname]`
+`/duel top [wins|losses|kitname]`
 
 **Permission:**
 
