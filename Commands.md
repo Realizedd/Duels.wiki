@@ -27,7 +27,8 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duels deletekit [name]](#duels-deletekit-name)
    - [/duels setitem [name]](#duels-setitem-name)
    - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
-   - [/duels addsign [kitname] [money]](#duels-addsign-kitname-money)
+   - [/duels addsign [money]](#duels-addsign-money)
+   - [/duels addsign [money] [kitname]](#duels-addsign-money-kitname)
    - [/duels delsign](#duels-delsign)
    - [/duels list](#duels-list)
    - [/duels setrating [username] [kitname] [amount]](#duels-setrating-username-kitname-amount)
@@ -367,14 +368,28 @@ Enable/disable options for kit.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels addsign [kitname] [money]" href="#duels-addsign-kitname-money">•</a>/duels addsign [kitname] [money]
+## <a name="/duels addsign [money]" href="#duels-addsign-money">•</a>/duels addsign [money]
 **Description:**
 
-Creates a queue sign with selected kit and bet.
+Creates a queue sign with selected bet.
 
 **Usage:**
 
-`/duels addsign [kitname] [money]`
+`/duels addsign [money]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels addsign [money] [kitname]" href="#duels-addsign-money-kitname">•</a>/duels addsign [money] [kitname]
+**Description:**
+
+Creates a queue sign with selected bet and kit.
+
+**Usage:**
+
+`/duels addsign [money] [kitname]`
 
 **Permission:**
 
