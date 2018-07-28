@@ -6,6 +6,7 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
 |-|-|
 | %duels_wins% | Displays the total duel wins of a player. |
 | %duels_losses% | Displays the total duel losses of a player. |
+| %duels_can_request% | Displays true or false based on whether the player is accepting request. |
 
 ## Placeholder for [Maximvdw's Plugins](https://www.spigotmc.org/resources/authors/maximvdw.6687/)
 
@@ -17,3 +18,4 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 |-|-|
 | {duels_wins} | Displays the total duel wins of a player. |
 | {duels_losses} | Displays the total duel losses of a player. |
+| {duels_can_request} | Displays true or false based on whether the player is accepting request. |
