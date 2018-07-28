@@ -19,3 +19,5 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 | {duels_wins} | Displays the total duel wins of a player. |
 | {duels_losses} | Displays the total duel losses of a player. |
 | {duels_can_request} | Displays true or false based on whether the player is accepting request. |
+
+Want more placeholders? Check out [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)!
