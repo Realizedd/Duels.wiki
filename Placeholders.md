@@ -21,3 +21,5 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 | {duels_can_request} | Displays true or false based on whether the player is accepting request. |
 
 Want more placeholders? Check out [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)!
+
+For even more placeholders, Check out [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/) **[Paid]**.
