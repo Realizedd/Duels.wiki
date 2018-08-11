@@ -4,21 +4,21 @@ An extension is used to add more features to Duels. All you need to do is place 
 
 ## Available Extensions
 
-### 1. [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)
+### 1. [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)  **[Free]**
 
 Add **Match Info** & **Kit Rating Placeholders** to your server! For more information, [check out the resource overview.](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)
 
 ![Direct Link: https://i.imgur.com/pjqJuq8.gif](https://i.imgur.com/pjqJuq8.gif)  ![Direct Link: https://i.imgur.com/FIBeUYd.gif](https://i.imgur.com/FIBeUYd.gif)
 ***
 
-### 2. [[Duels Extension] Certificates](https://www.spigotmc.org/resources/duels-extension-certificates.59352/)
+### 2. [[Duels Extension] Certificates](https://www.spigotmc.org/resources/duels-extension-certificates.59352/) **[Free]**
 
 Award winner of a duel with a Certificate Item which indicates that player has defeated the opponent. For more information, [check out the resource overview.](https://www.spigotmc.org/resources/duels-extension-certificates.59352/)
 
 ![Direct Link: https://i.imgur.com/ox4NKCQ.png](https://i.imgur.com/ox4NKCQ.png)
 ***
 
-### 3. [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/)
+### 3. [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/) **[Premium]**
 
 Create **Hologram**, **Head**, and **Sign Leaderboards** on your server! For more information, [check out the resource overview.](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/)
 
