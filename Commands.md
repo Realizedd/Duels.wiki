@@ -1,4 +1,4 @@
-For more information on permissions, see [Permissions](https://github.com/RealizedMC/Duels/wiki/Permissions/).
+For more information on permissions, see [Permissions](https://github.com/Realizedd/Duels/wiki/Permissions/).
 
 ## <a name="top" href="#wiki-top">•</a>Index
 **[Player Commands](#player-commands)**
