@@ -23,3 +23,11 @@ Award winner of a duel with a Certificate Item which indicates that player has d
 Create **Hologram**, **Head**, and **Sign Leaderboards** on your server! For more information, [check out the resource overview.](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/)
 
 ![Direct Link: https://i.imgur.com/39b4tvU.gif](https://i.imgur.com/39b4tvU.gif)  ![Direct Link: https://i.imgur.com/QKNn67M.png](https://i.imgur.com/QKNn67M.png)
+***
+
+### 4. [[Duels Extension] ArenaRegen](https://www.spigotmc.org/resources/duels-extension-arenaregen.59686/) **[Premium]**
+
+Create **Automatically Resetting Arenas** for Duels! For more information, [check out the resource overview.](https://www.spigotmc.org/resources/duels-extension-arenaregen.59686/)
+
+![Direct Link: https://i.imgur.com/bxVcX71.gif](https://i.imgur.com/bxVcX71.gif)
+***
