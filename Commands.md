@@ -7,6 +7,8 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duel [username] [money]](#duel-username-money)
    - [/duel accept [username]](#duel-accept-username)
    - [/duel deny [username]](#duel-deny-username)
+   - [/duel queue](#duel-queue)
+   - [/duel queue [kit] [bet]](#duel-queue-kit-bet)
    - [/duel stats](#duel-stats)
    - [/duel stats [username]](#duel-stats-username)
    - [/duel toggle](#duel-toggle)
@@ -27,6 +29,10 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duels deletekit [name]](#duels-deletekit-name)
    - [/duels setitem [name]](#duels-setitem-name)
    - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
+   - [/duels createqueue [money]](#duels-createqueue-money)
+   - [/duels createqueue [money] [kitname]](#duels-createqueue-money-kitname)
+   - [/duels deletequeue [money]](#duels-deletequeue-money)
+   - [/duels deletequeue [money] [kitname]](#duels-deletequeue-money-kitname)
    - [/duels addsign [money]](#duels-addsign-money)
    - [/duels addsign [money] [kitname]](#duels-addsign-money-kitname)
    - [/duels delsign](#duels-delsign)
@@ -115,6 +121,36 @@ Denies the duel request from player.
 **Permission:**
 
 `duels.duel (default: true)`
+
+[Return to Top](#index)
+***
+## <a name="/duel queue" href="#duel-queue">•</a>/duel queue
+**Description:**
+
+Opens the Queue GUI.
+
+**Usage:**
+
+`/duel queue`
+
+**Permission:**
+
+`duels.queue`
+
+[Return to Top](#index)
+***
+## <a name="/duel queue [kit] [bet]" href="#duel-queue-kit-bet">•</a>/duel queue [kit] [bet]
+**Description:**
+
+Enters a queue with kit and bet.
+
+**Usage:**
+
+`/duel queue [kit] [bet]`
+
+**Permission:**
+
+`duels.queue`
 
 [Return to Top](#index)
 ***
@@ -362,6 +398,62 @@ Enable/disable options for kit.
 **Usage:**
 
 `/duels useoption [name] [usepermission|arenaspecific]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels createqueue [money]" href="#duels-createqueue-money">•</a>/duels createqueue [money]
+**Description:**
+
+Creates a queue with selected bet.
+
+**Usage:**
+
+`/duels createqueue [money]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels createqueue [money] [kitname]" href="#duels-createqueue-money-kitname">•</a>/duels createqueue [money] [kitname]
+**Description:**
+
+Creates a queue with selected bet and kit.
+
+**Usage:**
+
+`/duels createqueue [money] [kitname]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels deletequeue [money]" href="#duels-deletequeue-money">•</a>/duels deletequeue [money]
+**Description:**
+
+Deletes a queue with the bet.
+
+**Usage:**
+
+`/duels deletequeue [money]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+## <a name="/duels deletequeue [money] [kitname]" href="#duels-deletequeue-money-kitname">•</a>/duels deletequeue [money] [kitname]
+**Description:**
+
+Deletes a queue with bet and kit.
+
+**Usage:**
+
+`/duels deletequeue [money] [kitname]`
 
 **Permission:**
 
