@@ -139,14 +139,14 @@ Opens the Queue GUI.
 
 [Return to Top](#index)
 ***
-## <a name="/duel queue [kit] [bet]" href="#duel-queue-kit-bet">•</a>/duel queue [kit] [bet]
+## <a name="/duel queue [-:kit] [bet]" href="#duel-queue-kit-bet">•</a>/duel queue [-:kit] [bet]
 **Description:**
 
 Enters a queue with kit and bet.
 
 **Usage:**
 
-`/duel queue [kit] [bet]`
+`/duel queue [-:kit] [bet]`
 
 **Permission:**
 
