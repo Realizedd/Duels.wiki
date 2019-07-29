@@ -1,6 +1,6 @@
 For more information on permissions, see [Permissions](https://github.com/Realizedd/Duels/wiki/Permissions/).
 
-## <a name="top" href="#wiki-top">•</a>Index
+## Index
 **[Player Commands](#player-commands)**
 1. [/duel](#duel)
    - [/duel [username]](#duel-username)
@@ -8,11 +8,11 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duel accept [username]](#duel-accept-username)
    - [/duel deny [username]](#duel-deny-username)
    - [/duel queue](#duel-queue)
-   - [/duel queue [kit] [bet]](#duel-queue-kit-bet)
+   - [/duel queue [-\|kit] [bet]](#duel-queue--kit-bet)
    - [/duel stats](#duel-stats)
    - [/duel stats [username]](#duel-stats-username)
    - [/duel toggle](#duel-toggle)
-   - [/duel top [wins\|losses\|kitname]](#duel-top-winslosseskitname)
+   - [/duel top [-\|wins\|losses\|kit]](#duel-top--winslosseskit)
 2. [/spectate](#spectate)
    - [/spectate [username]](#spectate-username)
 
@@ -24,32 +24,31 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duels delete [name]](#duels-delete-name)
    - [/duels info [name]](#duels-info-name)
    - [/duels toggle [name]](#duels-toggle-name)
-   - [/duels savekit [name]](#duels-savekit-name)
+   - [/duels tp [name]](#duels-tp-name)
+   - [/duels savekit <-o> [name]](#duels-savekit--o-name)
    - [/duels loadkit [name]](#duels-loadkit-name)
    - [/duels deletekit [name]](#duels-deletekit-name)
    - [/duels setitem [name]](#duels-setitem-name)
    - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
-   - [/duels createqueue [money]](#duels-createqueue-money)
-   - [/duels createqueue [money] [kitname]](#duels-createqueue-money-kitname)
-   - [/duels deletequeue [money]](#duels-deletequeue-money)
-   - [/duels deletequeue [money] [kitname]](#duels-deletequeue-money-kitname)
-   - [/duels addsign [money]](#duels-addsign-money)
-   - [/duels addsign [money] [kitname]](#duels-addsign-money-kitname)
+   - [/duels createqueue [money] [-\|kit]](#duels-createqueue-money--kit)
+   - [/duels deletequeue [money] [-\|kit]](#duels-deletequeue-money--kit)
+   - [/duels addsign [money] [-\|kit]](#duels-addsign-money--kit)
    - [/duels delsign](#duels-delsign)
    - [/duels list](#duels-list)
-   - [/duels setrating [username] [kitname] [amount]](#duels-setrating-username-kitname-amount)
+   - [/duels setrating [username] [-\|kit] [amount]](#duels-setrating-username--kit-amount)
    - [/duels edit [username] [wins\|losses] [amount]](#duels-edit-username-winslosses-amount)
-   - [/duels resetrating [username] [kitname\|all]](#duels-resetrating-username-kitnameall)
+   - [/duels resetrating [username] [-\|kit\|all]](#duels-resetrating-username--kitall)
    - [/duels reset [username]](#duels-reset-username)
    - [/duels setlobby](#duels-setlobby)
+   - [/duels lobby](#duels-lobby)
    - [/duels playsound [name]](#duels-playsound-name)
-   - [/duels reload [module]](#duels-reload-module)
-   - [/duels reload](#duels-reload)
+   - [/duels reload \<module>](#duels-reload-module)
 
 ***
 
-# <a name="Player Commands" href="#player-commands">•</a>Player Commands
-## <a name="duel" href="#duel">•</a>/duel
+<!-- # <a name="Player Commands" href="#player-commands">•</a>Player Commands -->
+# Player Commands
+## /duel
 **Description:**
 
 Displays the help page.
@@ -64,7 +63,7 @@ Displays the help page.
 
 [Return to Top](#index)
 ***
-## <a name="/duel [username]" href="#duel-username">•</a>/duel [username]
+## /duel [username]
 **Description:**
 
 Sends a duel request to player.
@@ -79,7 +78,7 @@ Sends a duel request to player.
 
 [Return to Top](#index)
 ***
-## <a name="/duel [username] [money]" href="#duel-username-money">•</a>/duel [username] [money]
+## /duel [username] [money]
 **Description:**
 
 Sends a duel request to player with given bet.
@@ -94,7 +93,7 @@ Sends a duel request to player with given bet.
 
 [Return to Top](#index)
 ***
-## <a name="/duel accept [username]" href="#duel-accept-username">•</a>/duel accept [username]
+## /duel accept [username]
 **Description:**
 
 Accepts the duel request from player.
@@ -109,7 +108,7 @@ Accepts the duel request from player.
 
 [Return to Top](#index)
 ***
-## <a name="/duel deny [username]" href="#duel-deny-username">•</a>/duel deny [username]
+## /duel deny [username]
 **Description:**
 
 Denies the duel request from player.
@@ -124,7 +123,7 @@ Denies the duel request from player.
 
 [Return to Top](#index)
 ***
-## <a name="/duel queue" href="#duel-queue">•</a>/duel queue
+## /duel queue
 **Description:**
 
 Opens the Queue GUI.
@@ -139,14 +138,16 @@ Opens the Queue GUI.
 
 [Return to Top](#index)
 ***
-## <a name="/duel queue [kit] [bet]" href="#duel-queue-kit-bet">•</a>/duel queue [kit] [bet]
+## /duel queue [-|kit] [bet]
 **Description:**
 
 Enters a queue with kit and bet.
 
+For no kit, enter `-`.
+
 **Usage:**
 
-`/duel queue [kit] [bet]`
+`/duel queue [-|kit] [bet]`
 
 **Permission:**
 
@@ -154,7 +155,7 @@ Enters a queue with kit and bet.
 
 [Return to Top](#index)
 ***
-## <a name="/duel stats" href="#duel-stats">•</a>/duel stats
+## /duel stats
 **Description:**
 
 Displays your duel stats.
@@ -169,7 +170,7 @@ Displays your duel stats.
 
 [Return to Top](#index)
 ***
-## <a name="/duel stats [username]" href="#duel-stats-username">•</a>/duel stats [username]
+## /duel stats [username]
 **Description:**
 
 Displays duel stats of the player.
@@ -184,7 +185,7 @@ Displays duel stats of the player.
 
 [Return to Top](#index)
 ***
-## <a name="/duel toggle" href="#duel-toggle">•</a>/duel toggle
+## /duel toggle
 **Description:**
 
 Enables/Disables receiving duel requests. Players with **duels.admin** will bypass this option.
@@ -199,14 +200,16 @@ Enables/Disables receiving duel requests. Players with **duels.admin** will bypa
 
 [Return to Top](#index)
 ***
-## <a name="/duel top [wins\|losses\|kitname]" href="#duel-top-winslosseskitname">•</a>/duel top [wins\|losses\|kitname]
+## /duel top [-|wins|losses|kit]
 **Description:**
 
 Displays the top 10 players with the most wins, losses, or elo rating for kit.
 
+For no kit, enter `-`.
+
 **Usage:**
 
-`/duel top [wins|losses|kitname]`
+`/duel top [-|wins|losses|kit]`
 
 **Permission:**
 
@@ -229,7 +232,7 @@ Displays the help page.
 
 [Return to Top](#index)
 ***
-## <a name="/spectate [username]" href="#spectate-username">•</a>/spectate [username]
+## /spectate [username]
 **Description:**
 
 Spectates a player in duel.
@@ -244,8 +247,8 @@ Spectates a player in duel.
 
 [Return to Top](#index)
 ***
-# <a name="Admin Commands" href="#admin-commands">•</a>Admin Commands
-## <a name="/duels" href="#duels">•</a>/duels
+# Admin Commands
+## /duels
 **Description:**
 
 Displays the help page.
@@ -260,7 +263,7 @@ Displays the help page.
 
 [Return to Top](#index)
 ***
-## <a name="/duels create [name]" href="#duels-create-name">•</a>/duels create [name]
+## /duels create [name]
 **Description:**
 
 Creates an arena with given name.
@@ -275,7 +278,7 @@ Creates an arena with given name.
 
 [Return to Top](#index)
 ***
-## <a name="/duels set [name] [1\|2]" href="#duels-set-name-12">•</a>/duels set [name] [1\|2]
+## /duels set [name] [1|2]
 **Description:**
 
 Sets the teleport position of an arena.
@@ -290,7 +293,7 @@ Sets the teleport position of an arena.
 
 [Return to Top](#index)
 ***
-## <a name="/duels delete [name]" href="#duels-delete-name">•</a>/duels delete [name]
+## /duels delete [name]
 **Description:**
 
 Deletes an arena.
@@ -305,7 +308,7 @@ Deletes an arena.
 
 [Return to Top](#index)
 ***
-## <a name="/duels info [name]" href="#duels-info-name">•</a>/duels info [name]
+## /duels info [name]
 **Description:**
 
 Displays information about arena with given name.
@@ -320,7 +323,7 @@ Displays information about arena with given name.
 
 [Return to Top](#index)
 ***
-## <a name="/duels toggle [name]" href="#duels-toggle-name">•</a>/duels toggle [name]
+## /duels toggle [name]
 **Description:**
 
 Enables/Disables an arena.
@@ -334,21 +337,38 @@ Enables/Disables an arena.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels savekit [name]" href="#duels-savekit-name">•</a>/duels savekit [name]
+***
+## /duels tp [name]
 **Description:**
 
-Saves a kit with given name.
+Teleports to an arena.
 
 **Usage:**
 
-`/duels savekit [name]`
+`/duels tp [name]`
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels loadkit [name]" href="#duels-loadkit-name">•</a>/duels loadkit [name]
+***
+## /duels savekit <-o> [name]
+**Description:**
+
+Saves a kit with given name. Use the parameter `-o` to overwrite existing kit.
+
+**Usage:**
+
+`/duels savekit <-o> [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+***
+## /duels loadkit [name]
 **Description:**
 
 Loads the selected kit to your inventory.
@@ -362,7 +382,8 @@ Loads the selected kit to your inventory.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels deletekit [name]" href="#duels-deletekit-name">•</a>/duels deletekit [name]
+***
+## /duels deletekit [name]
 **Description:**
 
 Deletes a kit with given name.
@@ -376,7 +397,8 @@ Deletes a kit with given name.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels setitem [name]" href="#duels-setitem-name">•</a>/duels setitem [name]
+***
+## /duels setitem [name]
 **Description:**
 
 Sets the displayed item for selected kit.
@@ -390,7 +412,8 @@ Sets the displayed item for selected kit.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels useoption [name] [usepermission\|arenaspecific]" href="#duels-useoption-name-usepermissionarenaspecific">•</a>/duels useoption [name] [usepermission\|arenaspecific]
+***
+## /duels useoption [name] [usepermission|arenaspecific]
 **Description:**
 
 Enable/disable options for kit.
@@ -404,90 +427,58 @@ Enable/disable options for kit.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels createqueue [money]" href="#duels-createqueue-money">•</a>/duels createqueue [money]
-**Description:**
-
-Creates a queue with selected bet.
-
-**Usage:**
-
-`/duels createqueue [money]`
-
-**Permission:**
-
-`duels.admin`
-
-[Return to Top](#index)
-## <a name="/duels createqueue [money] [kitname]" href="#duels-createqueue-money-kitname">•</a>/duels createqueue [money] [kitname]
+***
+## /duels createqueue [money] [-|kit]
 **Description:**
 
 Creates a queue with selected bet and kit.
 
+For no kit, enter `-`.
+
 **Usage:**
 
-`/duels createqueue [money] [kitname]`
+`/duels createqueue [money] [-|kit]`
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels deletequeue [money]" href="#duels-deletequeue-money">•</a>/duels deletequeue [money]
-**Description:**
-
-Deletes a queue with the bet.
-
-**Usage:**
-
-`/duels deletequeue [money]`
-
-**Permission:**
-
-`duels.admin`
-
-[Return to Top](#index)
-## <a name="/duels deletequeue [money] [kitname]" href="#duels-deletequeue-money-kitname">•</a>/duels deletequeue [money] [kitname]
+***
+## /duels deletequeue [money] [-|kit]
 **Description:**
 
 Deletes a queue with bet and kit.
 
+For no kit, enter `-`.
+
 **Usage:**
 
-`/duels deletequeue [money] [kitname]`
+`/duels deletequeue [money] [-|kit]`
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels addsign [money]" href="#duels-addsign-money">•</a>/duels addsign [money]
-**Description:**
-
-Creates a queue sign with selected bet.
-
-**Usage:**
-
-`/duels addsign [money]`
-
-**Permission:**
-
-`duels.admin`
-
-[Return to Top](#index)
-## <a name="/duels addsign [money] [kitname]" href="#duels-addsign-money-kitname">•</a>/duels addsign [money] [kitname]
+***
+## /duels addsign [money] [-|kit]
 **Description:**
 
 Creates a queue sign with selected bet and kit.
 
+For no kit, enter `-`.
+
 **Usage:**
 
-`/duels addsign [money] [kitname]`
+`/duels addsign [money] [-|kit]`
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
+***
 ## <a name="/duels delsign" href="#duels-delsign">•</a>/duels delsign
 **Description:**
 
@@ -502,10 +493,11 @@ Deletes the queue sign you are looking at.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels list" href="#duels-list">•</a>/duels list
+***
+## /duels list
 **Description:**
 
-Displays a list of arenas, kits, and queue signs.
+Displays a list of arenas, kits, queues, queue signs, and the lobby location.
 
 **Usage:**
 
@@ -516,21 +508,25 @@ Displays a list of arenas, kits, and queue signs.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels setrating [username] [kitname] [amount]" href="#duels-setrating-username-kitname-amount">•</a>/duels setrating [username] [kitname] [amount]
+***
+## /duels setrating [username] [-|kit] [amount]
 **Description:**
 
 Sets player's rating for kit.
 
 **Usage:**
 
-`/duels setrating [username] [kitname] [amount]`
+`/duels setrating [username] [-|kit] [amount]`
+
+For no kit, enter `-`.
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels edit [username] [wins\|losses] [amount]" href="#duels-edit-username-winslosses-amount">•</a>/duels edit [username] [wins\|losses] [amount]
+***
+## /duels edit [username] [wins|losses] [amount]
 **Description:**
 
 Sets player's wins or losses to given amount.
@@ -544,21 +540,25 @@ Sets player's wins or losses to given amount.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels resetrating [username] [kitname\|all]" href="#duels-resetrating-username-kitnameall">•</a>/duels resetrating [username] [kitname\|all]
+***
+## /duels resetrating [username] [-|kit|all]
 **Description:**
 
 Resets specified kit's rating or all ratings for player.
 
 **Usage:**
 
-`/duels resetrating [username] [kitname\|all]`
+`/duels resetrating [username] [-|kit|all]`
+
+For no kit, enter `-`.
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels reset [username]" href="#duels-reset-username">•</a>/duels reset [username]
+***
+## /duels reset [username]
 **Description:**
 
 Resets player's stats.
@@ -572,7 +572,8 @@ Resets player's stats.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels setlobby" href="#duels-setlobby">•</a>/duels setlobby
+***
+## /duels setlobby
 **Description:**
 
 Sets duel lobby on your current location.
@@ -586,7 +587,23 @@ Sets duel lobby on your current location.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels playsound [name]" href="#duels-playsound-name">•</a>/duels playsound [name]
+***
+## /duels lobby
+**Description:**
+
+Teleports to duel lobby.
+
+**Usage:**
+
+`/duels lobby`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+***
+## /duels playsound [name]
 **Description:**
 
 Plays the selected sound if defined in config.
@@ -600,31 +617,19 @@ Plays the selected sound if defined in config.
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels reload [module]" href="#duels-reload-module">•</a>/duels reload [module]
+***
+## /duels reload \<module\>
 **Description:**
 
-Reloads specified module.
+Reloads a specific module or the whole plugin.
 
 **Usage:**
 
-`/duels reload [module]`
+`/duels reload <module>`
 
 **Permission:**
 
 `duels.admin`
 
 [Return to Top](#index)
-## <a name="/duels reload" href="#duels-reload">•</a>/duels reload
-**Description:**
-
-Reloads the whole plugin.
-
-**Usage:**
-
-`/duels reload`
-
-**Permission:**
-
-`duels.admin`
-
-[Return to Top](#index)
+***
