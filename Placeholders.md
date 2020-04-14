@@ -20,6 +20,6 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 | {duels_losses} | Displays the total duel losses of a player. |
 | {duels_can_request} | Displays true or false based on whether the player is accepting request. |
 
-Want more placeholders? Check out [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)!
+**Want more placeholders? Check out [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)!**
 
-For even more placeholders, take a look at [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).
+**For even more placeholders, take a look at [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).**
