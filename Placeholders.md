@@ -22,4 +22,4 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 
 Want more placeholders? Check out [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-placeholders.59161/)!
 
-For even more placeholders, take a look at [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/) **[Premium]**.
+For even more placeholders, take a look at [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).
