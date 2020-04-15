@@ -5,5 +5,5 @@
 * [Placeholders](https://github.com/Realizedd/Duels/wiki/Placeholders)
 * [Extensions](https://github.com/Realizedd/Duels/wiki/Extensions)
 * [Updating From v2](https://github.com/Realizedd/Duels/wiki/Updating-From-v2)
-* [Configuration Example](https://github.com/Realizedd/Duels/blob/master/duels-plugin/src/main/resources/config.yml)
-* [Messages Example](https://github.com/Realizedd/Duels/blob/master/duels-plugin/src/main/resources/lang.yml)
+* [config.yml Example](https://github.com/Realizedd/Duels/blob/master/duels-plugin/src/main/resources/config.yml)
+* [lang.yml Example](https://github.com/Realizedd/Duels/blob/master/duels-plugin/src/main/resources/lang.yml)
