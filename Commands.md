@@ -1,3 +1,4 @@
+
 For more information on permissions, see [Permissions](https://github.com/Realizedd/Duels/wiki/Permissions/).
 
 ## Index
@@ -7,13 +8,14 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duel [username] [money]](#duel-username-money)
    - [/duel accept [username]](#duel-accept-username)
    - [/duel deny [username]](#duel-deny-username)
-   - [/duel queue](#duel-queue)
-   - [/duel queue [-\|kit] [bet]](#duel-queue--kit-bet)
    - [/duel stats](#duel-stats)
    - [/duel stats [username]](#duel-stats-username)
    - [/duel toggle](#duel-toggle)
    - [/duel top [-\|wins\|losses\|kit]](#duel-top--winslosseskit)
-2. [/spectate](#spectate)
+2. [/queue](#queue)
+   - [/queue join [-\|kit] [bet]](#queue-join--kit-bet)
+   - [/queue leave](#queue-leave)
+3. [/spectate](#spectate)
    - [/spectate [username]](#spectate-username)
 
 **[Admin Commands](#admin-commands)**
@@ -24,19 +26,20 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duels delete [name]](#duels-delete-name)
    - [/duels info [name]](#duels-info-name)
    - [/duels toggle [name]](#duels-toggle-name)
-   - [/duels tp [name]](#duels-tp-name)
+   - [/duels tp [name] <-2>](#duels-tp-name--2)
    - [/duels savekit <-o> [name]](#duels-savekit--o-name)
    - [/duels loadkit [name]](#duels-loadkit-name)
    - [/duels deletekit [name]](#duels-deletekit-name)
    - [/duels setitem [name]](#duels-setitem-name)
-   - [/duels useoption [name] [usepermission\|arenaspecific]](#duels-useoption-name-usepermissionarenaspecific)
+   - [/duels options [name]](#duels-options-name)
+   - [/duels bind [name]](#duels-bind-name)
    - [/duels createqueue [money] [-\|kit]](#duels-createqueue-money--kit)
    - [/duels deletequeue [money] [-\|kit]](#duels-deletequeue-money--kit)
    - [/duels addsign [money] [-\|kit]](#duels-addsign-money--kit)
    - [/duels delsign](#duels-delsign)
    - [/duels list](#duels-list)
    - [/duels setrating [username] [-\|kit] [amount]](#duels-setrating-username--kit-amount)
-   - [/duels edit [username] [wins\|losses] [amount]](#duels-edit-username-winslosses-amount)
+   - [/duels edit [username] [add\|remove\|set] [wins\|losses] [amount]](#duels-edit-username-addremoveset-winslosses-amount)
    - [/duels resetrating [username] [-\|kit\|all]](#duels-resetrating-username--kitall)
    - [/duels reset [username]](#duels-reset-username)
    - [/duels setlobby](#duels-setlobby)
@@ -45,10 +48,8 @@ For more information on permissions, see [Permissions](https://github.com/Realiz
    - [/duels reload \<module>](#duels-reload-module)
 
 ***
-
-<!-- # <a name="Player Commands" href="#player-commands">•</a>Player Commands -->
 # Player Commands
-## /duel
+## <a name="/duel" href="#duel">•</a>/duel
 **Description:**
 
 Displays the help page.
@@ -123,38 +124,6 @@ Denies the duel request from player.
 
 [Return to Top](#index)
 ***
-## /duel queue
-**Description:**
-
-Opens the Queue GUI.
-
-**Usage:**
-
-`/duel queue`
-
-**Permission:**
-
-`duels.queue`
-
-[Return to Top](#index)
-***
-## /duel queue [-|kit] [bet]
-**Description:**
-
-Enters a queue with kit and bet.
-
-For no kit, enter `-`.
-
-**Usage:**
-
-`/duel queue [-|kit] [bet]`
-
-**Permission:**
-
-`duels.queue`
-
-[Return to Top](#index)
-***
 ## /duel stats
 **Description:**
 
@@ -217,6 +186,51 @@ For no kit, enter `-`.
 
 [Return to Top](#index)
 ***
+## <a name="/queue" href="#queue">•</a>/queue
+**Description:**
+
+Opens the queues GUI.
+
+**Usage:**
+
+`/queue`
+
+**Permission:**
+
+`duels.queue`
+
+[Return to Top](#index)
+***
+## /queue join [-|kit] [bet]
+**Description:**
+
+Enters a queue with kit and bet.
+
+**Usage:**
+
+`/queue join [-|kit] [bet]`
+
+**Permission:**
+
+`duels.queue`
+
+[Return to Top](#index)
+***
+## /queue leave
+**Description:**
+
+Leaves your current queue.
+
+**Usage:**
+
+`/queue leave`
+
+**Permission:**
+
+`duels.queue`
+
+[Return to Top](#index)
+***
 ## <a name="/spectate" href="#spectate">•</a>/spectate
 **Description:**
 
@@ -248,7 +262,7 @@ Spectates a player in duel.
 [Return to Top](#index)
 ***
 # Admin Commands
-## /duels
+## <a name="/duels" href="#duels">•</a>/duels
 **Description:**
 
 Displays the help page.
@@ -338,14 +352,14 @@ Enables/Disables an arena.
 
 [Return to Top](#index)
 ***
-## /duels tp [name]
+## /duels tp [name] <-2>
 **Description:**
 
-Teleports to an arena.
+Teleports to an arena's first spawnpoint. Append the option `-2` to teleport to the second spawnpoint!
 
 **Usage:**
 
-`/duels tp [name]`
+`/duels tp [name] <-2>`
 
 **Permission:**
 
@@ -413,14 +427,29 @@ Sets the displayed item for selected kit.
 
 [Return to Top](#index)
 ***
-## /duels useoption [name] [usepermission|arenaspecific]
+## /duels options [name]
 **Description:**
 
-Enable/disable options for kit.
+Opens the options GUI for kit.
 
 **Usage:**
 
-`/duels useoption [name] [usepermission|arenaspecific]`
+`/duels options [name]`
+
+**Permission:**
+
+`duels.admin`
+
+[Return to Top](#index)
+***
+## /duels bind [name]
+**Description:**
+
+Opens the arena bind GUI for kit.
+
+**Usage:**
+
+`/duels bind [name]`
 
 **Permission:**
 
@@ -479,7 +508,7 @@ For no kit, enter `-`.
 
 [Return to Top](#index)
 ***
-## <a name="/duels delsign" href="#duels-delsign">•</a>/duels delsign
+## /duels delsign
 **Description:**
 
 Deletes the queue sign you are looking at.
@@ -526,14 +555,14 @@ For no kit, enter `-`.
 
 [Return to Top](#index)
 ***
-## /duels edit [username] [wins|losses] [amount]
+## /duels edit [username] [add|remove|set] [wins|losses] [amount]
 **Description:**
 
-Sets player's wins or losses to given amount.
+Add/remove/set the amount of wins/losses for player.
 
 **Usage:**
 
-`/duels edit [username] [wins|losses] [amount]`
+`/duels edit [username] [add|remove|set] [wins|losses] [amount]`
 
 **Permission:**
 
