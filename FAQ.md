@@ -32,6 +32,7 @@ A. Type the following command while looking at a sign:
 **Q. How do I setup Sumo with Duels?**
 
 A. Check out the following video:
+
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/uiSQTC09TXY/0.jpg)](http://www.youtube.com/watch?v=uiSQTC09TXY)
 
 ***
