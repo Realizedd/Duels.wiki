@@ -1,4 +1,4 @@
-* [Home](https://github.com/Realizedd/Duels/wiki/)
+* [FAQ](https://github.com/Realizedd/Duels/wiki/)
 * [Commands](https://github.com/Realizedd/Duels/wiki/Commands)
 * [Permissions](https://github.com/Realizedd/Duels/wiki/Permissions)
 * [Placeholders](https://github.com/Realizedd/Duels/wiki/Placeholders)
