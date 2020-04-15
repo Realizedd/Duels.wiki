@@ -3,6 +3,7 @@
 **Q. How do I create an arena?**
 
 A. Here's a video tutorial:
+
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3aVz9jQKJ2E/0.jpg)](http://www.youtube.com/watch?v=3aVz9jQKJ2E)
 
 ***
