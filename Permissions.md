@@ -2,11 +2,11 @@
 | Permission | Command |
 | ---------- | ------- |
 | duels.duel (default: true) | /duel |
-| duels.queue  | /queue |
 | duels.stats  | /duel stats |
 | duels.stats.others | /duel stats [username]  |
 | duels.toggle | /duel toggle |
 | duels.top | /duel top |
+| duels.queue  | /queue |
 | duels.spectate | /spectate |
 | duels.admin | /duels |
 
