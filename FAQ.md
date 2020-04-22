@@ -1,6 +1,6 @@
-## Frequently Asked Questions
+# Frequently Asked Questions
 
-**Q. How do I create an arena?**
+## **Q. How do I create an arena?**
 
 A. Here's a video tutorial:
 
