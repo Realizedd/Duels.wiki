@@ -48,7 +48,7 @@ A. You can create a self-resetting arena with **[[Duels Extension] ArenaRegen](h
 A. You are most likely using a plugin that separates inventories among worlds, such as PerWorldInventory or Multiverse-Inventories. These plugins are not compatible with Duels unless you follow these steps:
 1. Move all your arenas into a single world.
 2. Create a duel lobby in the same world.
-3. Disable dueling in other worlds using the `disabled-worlds` option.
+3. Disable dueling in other worlds using the `blacklisted-worlds` option.
 4. You're done! This limits dueling to one world, preventing the issue.
 
 ***
